@@ -1,0 +1,8 @@
+Rows: 7043
+Train: 5634
+Test: 1409
+Majority baseline accuracy: 0.7346
+              model  accuracy  precision   recall       f1
+Logistic Regression  0.805536   0.657233 0.558824 0.604046
+      Random Forest  0.780696   0.611684 0.475936 0.535338
+  Gradient Boosting  0.806246   0.673540 0.524064 0.589474
